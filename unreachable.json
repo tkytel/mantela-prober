@@ -1,12 +1,3 @@
 {
-  "providers": [
-    {
-      "identifier": "47abe85d-fe09-691d-f928-4f75b27a157f",
-      "name": "hedgehog-tokyo",
-      "prefix": "242",
-      "mantela": "https://toybox.rainyvillage.jp/mantela/mantela.json",
-      "unavailable": false,
-      "failure_count": 1
-    }
-  ]
+  "providers": []
 }
